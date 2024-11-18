@@ -20,10 +20,10 @@ Default: OFF
 
 With this option, you can specify whether to build the benchmarking tools.
 
-#### BUILD_INTSQRT
+#### ENABLE_INTSQRT
 Default: OFF
 
-When this option is turned on, sqrt is computed with integer operations. The default configuration is to compute using the standard library sqrt function internally. On many CPUs with built-in FPUs, this is essentially a one-instruction computation, and therefore very fast. On the other hand, if the CPU does not have a built-in FPU, enabling this option may result in faster computation. It may also be better to turn this option ON if the sqrt function in the standard library is unreliable.
+If this option is turned on, sqrt will be computed with integer operations. The default configuration is to compute using the standard library sqrt function internally. On many CPUs with built-in FPUs, this is essentially a one-instruction computation, and therefore very fast. On the other hand, if the CPU does not have a built-in FPU, enabling this option may result in faster computation. It may also be better to turn this option on if the sqrt function in the standard library is unreliable.
 
 #### ENABLE_INLINING
 Default: OFF
