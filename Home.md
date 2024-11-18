@@ -68,17 +68,17 @@ Enable architecture-specific optimization upon building library.
 ### BUILD_EXHAUSTIVE_TESTING
 Default: OFF
 
-### _COMPILER_SUPPORTS_INT128
+### SET_COMPILER_SUPPORTS_INT128
 Default: auto detect
 
 Set whether the compiler supports __int128 type
 
-### _COMPILER_SUPPORTS_FLOAT128
+### SET_COMPILER_SUPPORTS_FLOAT128
 Default: auto detect
 
 Set whether the compiler supports __float128 type
 
-### _LONGDOUBLE_IS_FLOAT128
+### SET_LONGDOUBLE_IS_FLOAT128
 Default: auto detect
 
 Set whether long double is IEEE binary128
