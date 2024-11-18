@@ -63,7 +63,7 @@ Enable generating coverage data.
 #### ENABLE_ARCH_OPTIMIZATION
 Default: ON
 
-Enable architecture-specific optimization upon building library.
+Enable architecture-specific optimization upon building the library. When this option is on, optimization using architecture-specific intrinsics is enabled.
 
 #### BUILD_EXHAUSTIVE_TESTING
 Default: OFF
