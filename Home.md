@@ -25,6 +25,65 @@ Default: OFF
 
 When this option is turned on, sqrt is computed with integer operations. On most architectures, the default setting is faster. On CPUs without FPUs, integer computation may be faster. It may also be better to turn this option ON if the sqrt function in the standard library is unreliable.
 
+### ENABLE_INLINING
+Default: OFF
+
+Turning this option ON will cause aggressive inlining when building the library. The library will be more optimized, but it may take longer to build.
+
+### ENABLE_LTO
+Default:OFF
+
+Turning this option on will build the LTO version of the library.
+
+### ENABLE_ASAN
+Default: OFF
+
+Enable address sanitizer during tester build.
+
+### ENABLE_CUDA_TEST
+Default: OFF
+
+Enable building CUDA tester.
+
+### INSTALL_CONTINUOUS_TESTERS
+Default: OFF
+
+Enable installing continuous testers.
+
+### ENABLE_DOXYGEN
+Default: OFF
+
+Enable generating documents with Doxygen.
+
+### ENABLE_COVERAGE
+Default: OFF
+
+Enable generating coverage data.
+
+### ENABLE_ARCH_OPTIMIZATION
+Default: ON
+
+Enable architecture-specific optimization upon building library.
+
+### BUILD_EXHAUSTIVE_TESTING
+Default: OFF
+
+### _COMPILER_SUPPORTS_INT128
+Default: auto detect
+
+Set whether the compiler supports __int128 type
+
+### _COMPILER_SUPPORTS_FLOAT128
+Default: auto detect
+
+Set whether the compiler supports __float128 type
+
+### _LONGDOUBLE_IS_FLOAT128
+Default: auto detect
+
+Set whether long double is IEEE binary128
+
+
 
 ## Build methods
 
