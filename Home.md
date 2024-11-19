@@ -3,7 +3,7 @@
 #### BUILD_LIBS
 Default: ON
 
-With this option, you can specify whether to build the library. If you use TLFloat as a submodule, you can install the library without building it to reduce build time.
+With this option, you can specify whether to build the library. If you use TLFloat as a submodule, you can install only the include files without building the library to reduce build time.
 
 #### BUILD_TESTS
 Default: ON
