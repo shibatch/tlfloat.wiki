@@ -1,3 +1,19 @@
+## Q&A
+
+Q: What is the difference between SLEEF and TLFloat?
+
+A: They are positioned differently.
+
+SLEEF is vectorized and designed to prioritize high throughput above
+all else. SLEEF allows for errors in excess of 1 ULP under certain
+conditions in its specification. TLFloat, on the other hand, is
+designed to complement some of SLEEF's features and is designed to
+prioritize accuracy and portability over throughput. TLFloat is
+designed to work reliably by keeping the code as simple as possible,
+and is carefully implemented to ensure that errors exceeding 1 ULP are
+not introduced under any conditions.
+
+
 ## CMake options
 
 #### BUILD_LIBS
